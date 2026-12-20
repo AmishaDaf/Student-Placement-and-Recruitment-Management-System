@@ -1,0 +1,41 @@
+# Local environment files; keep the safe templates.
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+/backend/instance/
+
+# Student resume uploads (keep the empty folder placeholder).
+/backend/app/uploads/resumes/*
+!/backend/app/uploads/resumes/.gitkeep
+
+# Node.js and Vite
+node_modules/
+dist/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local databases and logs
+*.sqlite
+*.sqlite3
+*.db
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
