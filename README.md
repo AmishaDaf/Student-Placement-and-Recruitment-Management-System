@@ -5,6 +5,7 @@ A student placement management application with a React/Vite frontend and a Flas
 
 ## Technology
 
+
 - **Frontend:** React, JavaScript, Vite, React Router, CSS
 - **Backend:** Python, Flask, Flask-SQLAlchemy, Flask-Migrate, Flask-JWT-Extended
 - **Database:** MySQL via PyMySQL
@@ -156,7 +157,10 @@ git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
 git push -u origin main
 ```
 
-If GitHub prompts for authentication, use the Git credential manager or a GitHub-supported authentication method; do not put access tokens in this README or in the remote URL.
+If GitHub prompts for authentication, use the Git credential manager or a GitHub-supported authentication method; do not put access tokens in this README or i
+
+
+n the remote URL.
 =======
 # Student-Placement-And-Recruitment-Management-System
 >>>>>>> 339f12da89ea29ee2f2c50ea38f050bb0812acf0
